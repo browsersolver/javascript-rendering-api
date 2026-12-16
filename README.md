@@ -14,7 +14,7 @@ Use it for single-page apps, infinite lists and any site whose content only appe
 
 | Endpoint | Request | Credits |
 |---|---|---|
-| [JavaScript Rendering API](#javascript-rendering-api) | `GET /v1/website/rendering` | 2 |
+| [JavaScript Rendering API](#javascript-rendering-api) | `GET /v1/website/rendering` | 200 |
 
 ## Table of contents
 
@@ -44,7 +44,7 @@ pip install requests        # Python
 
 Run a managed browser session against a public URL and collect the HTML after client-side scripts finish. Prefer Crawler for static markup; escalate to WebUnlocker on approved hosts when challenges persist.
 
-`GET https://api.browsersolver.com/v1/website/rendering` · **2 credits per request** · [API reference](https://app.browsersolver.com/openapi)
+`GET https://api.browsersolver.com/v1/website/rendering` · **200 credits per request** · [API reference](https://app.browsersolver.com/openapi)
 
 ### Request parameters
 
@@ -143,7 +143,7 @@ Create an account on [BrowserSolver](https://app.browsersolver.com/register), co
 
 ### How much does a request cost?
 
-Credits per call: `/v1/website/rendering` **2**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
+Credits per call: `/v1/website/rendering` **200**. See [BrowserSolver pricing](https://www.browsersolver.com/pricing).
 
 ### How do I wait for dynamic content?
 
@@ -151,7 +151,7 @@ Pass a CSS or XPath selector in `wait_for`; the browser waits until it exists or
 
 ### When should I use Crawler instead?
 
-If the HTML already contains your data, the Crawler tier is faster and cheaper (1 credit instead of 2).
+If the HTML already contains your data, the Crawler tier is faster and cheaper (100 credits instead of 200).
 
 ### Which languages are supported?
 
